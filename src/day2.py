@@ -28,7 +28,7 @@ def nextLetter(start:str, program:list) -> str:
 
 walked = 0
 wayp = 'r'  # starting waypoint
-with open(getcwd()+'/AdventCode26/day2input.txt') as f:
+with open(getcwd()+'/input/day2input.txt') as f:
     program = list(f.read())
 
     # first part: read and walk

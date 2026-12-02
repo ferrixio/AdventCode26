@@ -2,7 +2,7 @@ from numpy import loadtxt
 from os import getcwd
 
 if __name__ == "__main__":
-    ids = loadtxt(getcwd()+'\\Advent of Code 2026\\day1input.txt')
+    ids = loadtxt(getcwd()+'input/day1input.txt')
 
     dd = dict()
     for i in ids:
